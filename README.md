@@ -22,13 +22,13 @@
 ## 📬 Contact Me  
 
 <p align="center">
-  <a href="mailto:yahiaahmedyahia2003@gmail.com" target="_blank">
+  <a href="mailto:yahiaahmedyahia2003@gmail.com">
     <img src="https://img.icons8.com/?size=100&id=P7UIlhbpWzZm&format=png&color=000000" alt="Email" width="55px" title="Email"/>
   </a>
   <a href="https://www.linkedin.com/in/yehia-ahmed-687177260/" target="_blank" >
     <img src="https://img.icons8.com/?size=100&id=13930&format=png&color=000000" alt="LinkedIn" width="55px" title="LinkedIn"/>
   </a>
-  <a href="https://wa.me/01005116936" target="_blank">
+  <a href="https://wa.me/+201005116936" target="_blank">
     <img src="https://img.icons8.com/?size=100&id=16713&format=png&color=000000" alt="WhatsApp" width="55px" title="WhatsApp"/>
   </a>
 </p>
